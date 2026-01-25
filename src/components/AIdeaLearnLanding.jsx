@@ -32,6 +32,7 @@ import {
   ArrowLeft,
 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import Games from "../pages/games";
 
 // --- KOMPONEN LOGIN MODAL (UPDATED) ---
 const LoginModal = ({ isOpen, onClose, isDark }) => {
@@ -903,6 +904,8 @@ const AIdeaLearnLanding = () => {
           </div>
         </div>
       </section>
+
+      <Games/>
 
       {/* --- NEW SECTION: TECHNOLOGY DEEP DIVE --- */}
       <section
